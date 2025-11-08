@@ -1,0 +1,77 @@
+*{
+text-decoration: none;
+list-style: none;
+
+}
+header nav h1{
+    display:flex;
+    justify-content: center;
+    margin-left:20px;
+    
+
+}
+header nav .navigation ul{
+display:flex;
+flex-direction: row;
+justify-content: center;
+gap:30px;
+background-color: rgb(234, 93, 42);
+
+padding:20px;
+}
+header nav .navigation ul a{
+    color:white;
+}
+.hero h2,p,a{
+    display: flex;
+    justify-content: center;
+}
+.container h2{
+    display:flex;
+    justify-self: center;
+}
+.filters button{
+    background-color: rgb(234,93,42);
+    color:white;
+    padding:5px;
+    border-radius: 2px;
+}
+.filters{
+  display:flex;
+  justify-content: center;
+  gap:30px;
+}
+.projects h2{
+    display:flex;
+    justify-content: center;
+
+}
+.projects .projects-container{
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.contact-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:20px;
+    background-color: rgb(234, 93, 42);
+    margin-left:520px;
+    margin-right:520px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 5px;
+}
+.contact-form input,textarea,button{
+    padding:5px;
+    border-radius: 3px;
+    border:none;
+}
+.contact h2,p{
+ display:flex;
+ justify-content: center;
+}
+
